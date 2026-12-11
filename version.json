@@ -1,11 +1,11 @@
 {
  "app": {
-  "code": 142,
-  "name": "1.42",
-  "url": "https://raw.githubusercontent.com/sengarsssss-max/road-roster-updates/main/app/RoadRoster-1.42.apk",
-  "size": 6135761,
-  "sha256": "59547ff572f28c282e6b4d97f561cb51373b088389f6658dc6811e595520468a",
-  "notes": "रोज़ की बोलचाल ज़्यादा समझता है; फोन काटो किसी भी तरह; आगे एटीएम, दवा, अस्पताल, थाना, पंचर; ऐप उनके काम से (ब्राउज़र, गैलरी, सेटिंग)"
+  "code": 196,
+  "name": "1.96",
+  "url": "https://raw.githubusercontent.com/sengarsssss-max/road-roster-updates/main/app/RoadRoster-1.96.apk",
+  "size": 6181273,
+  "sha256": "ed885f561a30970e661535629666064a40e68fe5d3e2950316d0fa6b4163ee1a",
+  "notes": "गाड़ी का नाप cm और फ़ुट-इंच में; मिली-जुली rating; साफ़ आवाज़ (भराव शब्द, बीच में सुधार); रात के सफ़र में ज़्यादा भरोसेमंद"
  },
  "model": {
   "id": "vosk-model-small-hi-0.22",
@@ -14,10 +14,11 @@
   "sha256": "24c9ee060693f41b3b7e2e634cfc471df8daedf0344ec2d4e69356d8ad702b06"
  },
  "map": {
-  "id": "osm-india-2026-11-08b",
-  "url": "https://raw.githubusercontent.com/sengarsssss-max/road-roster-updates/main/packs/map-osm-india-2026-11-08b.zip",
-  "size": 15882699,
-  "sha256": "9b825d4a38266b6b130a5e35302303a50b32967e8c27d6cc634dee8805774743"
+  "id": "osm-india-2026-12-11-0613",
+  "url": "https://raw.githubusercontent.com/sengarsssss-max/road-roster-updates/main/packs/map-osm-india-2026-12-11-0613.zip",
+  "size": 16554122,
+  "sha256": "abfbd01d35760560f1ae88ca549456ece2134a6ad43d9eb685a31b115cdcd7fd",
+  "tiles": "https://raw.githubusercontent.com/sengarsssss-max/road-roster-updates/main/packs/map-osm-india-2026-12-11-0613/"
  },
  "lex": {
   "id": "lex-2026-11-08c",
